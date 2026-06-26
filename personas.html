@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ejercicio 2 - Personas con JS</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <header class="page-header">
+      <h1>Ejercicio 2 - Personas con JS</h1>
+      <p>Formulario y tabla con personas, IMC calculado y filas eliminables.</p>
+    </header>
+
+    <section class="nav-row">
+      <a href="index.html">← Volver al índice</a>
+    </section>
+
+    <section class="section-header">
+      <h2>Agregar persona</h2>
+    </section>
+
+    <form id="personForm" class="form-grid">
+      <div class="field-group">
+        <label for="firstName">Nombre</label>
+        <input id="firstName" name="firstName" required />
+      </div>
+      <div class="field-group">
+        <label for="lastName">Apellido</label>
+        <input id="lastName" name="lastName" required />
+      </div>
+      <div class="field-group">
+        <label for="age">Edad</label>
+        <input id="age" name="age" type="number" min="1" required />
+      </div>
+      <div class="field-group">
+        <label for="height">Altura (m)</label>
+        <input id="height" name="height" type="number" step="0.01" min="0.5" required />
+      </div>
+      <div class="field-group">
+        <label for="weight">Peso (kg)</label>
+        <input id="weight" name="weight" type="number" step="0.1" min="10" required />
+      </div>
+      <div class="field-group buttons-cell">
+        <button type="submit">Agregar persona</button>
+      </div>
+    </form>
+
+    <section class="table-shell">
+      <table id="peopleTable">
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Edad</th>
+            <th>Altura</th>
+            <th>Peso</th>
+            <th>IMC</th>
+            <th>Acción</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="personas.js"></script>
+</body>
+</html>

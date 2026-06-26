@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ejercicio 1 - Flexbox</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <header class="page-header">
+      <h1>Ejercicio 1 - Flexbox</h1>
+      <p>Tarjetas generadas desde un arreglo y organizadas con Flexbox.</p>
+    </header>
+
+    <section class="nav-row">
+      <a href="index.html">← Volver al índice</a>
+    </section>
+
+    <section class="section-header">
+      <h2>Productos</h2>
+      <p>Ordena o filtra los bloques usando JavaScript.</p>
+    </section>
+
+    <div class="control-row">
+      <button id="sortButton">Ordenar por nombre</button>
+      <button id="filterButton" class="secondary">Mostrar solo destacados</button>
+      <button id="resetButton" class="secondary">Restablecer lista</button>
+    </div>
+
+    <section id="cardsContainer" class="cards-row"></section>
+  </main>
+  <script src="flexbox.js"></script>
+</body>
+</html>
